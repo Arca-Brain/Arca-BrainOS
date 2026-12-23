@@ -37,6 +37,7 @@ PATH_ADR: "_Arca-BrainOS/adr/"
 1. **No Massive Modifications:** NEVER create or edit more than 3 files in a single workflow without explicit user confirmation in chat.
 2. **Preserve Human Style (Project & Thought Notes):** Do not rewrite or erase human-authored content in project (`P-`) or personal notes (`2-Ressources/Notes/`). You may only add wikilinks `[[...]]`, update task checkboxes (`- [ ]`), or append session worklogs.
 3. **No Em-Dashes (Style Rule):** NEVER use em-dashes (`—`) in notes, documentation, or syntheses. Replace with colons (`:`), commas (`,`), or parentheses `()`.
+4. **Global ZDR Privacy Guardrail (`governance.md`):** `_Arca-BrainOS/governance.md` applies to **all skills, harnesses, and global searches** (not only `arca-briefing`). On any non-ZDR (non-sovereign / non-local) runner, consult `PATH_GOVERNANCE` before any cross-vault scan (`arca-impact`, `arca-query`, `arca-audit`, `grep`) and **NEVER** read the body or extract content from Areas marked `confidentiality: "sovereign"`, projects `P-` inheriting `sovereign` (or explicitly overridden), or `sovereign` pointers (e.g., `ephemeride_source`). For any `P-` project, inspect only its YAML frontmatter (`areas:`, `confidentiality:`) before opening the body.
 
 ## Skill Catalogue
 

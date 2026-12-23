@@ -31,6 +31,7 @@ Scanner la structure pour détecter les frictions, les notes isolées, maintenir
    - S'assure que les derniers fichiers créés dans `2-Ressources/IA-generated/` sont bien répertoriés dans `_Arca-BrainOS/log.md` et accessibles via la structure de `Home.md`.
 
 5. **Consolidation & Bilan Temporel des Projets (Actifs & Archivés) :**
+   - **Filtre de Confidentialité ZDR (`_Arca-BrainOS/governance.md`) :** Sur tout runner non-ZDR, consulte d'abord `_Arca-BrainOS/governance.md`. Exclut le corps de toute note ou projet résolu en `sovereign` des scans de contenu (liens brisés, audits textuels) ; pour le bilan temporel ci-dessous, lis strictement le bloc frontmatter YAML (métriques numériques uniquement) sans jamais inspecter le corps du fichier.
    - Scanne tous les fichiers projets dans `1-Projects/` (projets actifs) et `4-Archives/Projets/` (projets archivés).
    - Extrait les métadonnées frontmatter YAML de chaque note projet : `sessions_count`, `total_real_duration`, `total_estimated_manual`, `total_time_saved`.
    - Calcule la somme globale des sessions, du temps réel (Deep Work + IA), du temps estimé sans IA, du gain de temps net et du multiplicateur global de vitesse (ROI IA).

@@ -11,6 +11,7 @@ Agir comme un pont cognitif dans le Second Cerveau en croisant le savoir déjà 
 ## Workflow d'Exécution Séquentiel
 
 1. **Recherche Multi-niveaux (Sémantique & Structure) :**
+   - **Filtre de Confidentialité ZDR (`_Arca-BrainOS/governance.md`) :** Sur tout runner non-ZDR, consulte d'abord `_Arca-BrainOS/governance.md` et exclus explicitement de toute recherche globale (`grep`, scan de contenu) les Domaines marqués `confidentiality: "sovereign"`, leurs projets `P-` hérités, ainsi que les sources pointées comme `sovereign` (ex : `ephemeride_source`). Ne lis jamais le corps de ces fichiers hors runner ZDR/local.
    - Effectue une recherche sémantique ciblée pour identifier les notes distillées concernées (`2-Ressources/IA-generated/AI-Distil-...`).
    - Effectue une recherche sémantique dans l'Inbox (`0-Inbox/` et ses sous-dossiers) pour trouver des sources brutes ou des notes en attente de traitement liées au sujet.
    - Parcourt les MOCs thématiques (`T-...`) dans `2-Ressources/Themes/` pour identifier où ces notes sont ancrées.
