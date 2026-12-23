@@ -7,6 +7,8 @@ tags:
   - area
   - para
 quality_standard: ""
+confidentiality: "standard" # standard | sovereign
+proactive: true # true | false
 last_review: "{{date:YYYY-MM-DD}}"
 banner: ""
 ---

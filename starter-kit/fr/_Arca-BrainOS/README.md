@@ -15,7 +15,7 @@
 - **`[[_Arca-BrainOS/scripts/README|scripts/]]`** : *Scripts & Registres Automatisés*
   Contient les scripts shell (ingestion YouTube) et leurs registres de dédoublonnage.
 - **`[[_Arca-BrainOS/adr/README|adr/]]`** : *Architecture Decision Records*
-  Registre officiel des décisions architecturales et arbitrages structurants (ADR-001 à ADR-012).
+  Registre officiel des décisions architecturales et arbitrages structurants (ADR-001 à ADR-016).
 - **`tests/`** : *Banc d'Essai Agentique & Fixtures*
   Contient les jeux de test (`fixtures/`) et le protocole d'évaluation de non-régression (`arca-test`).
 
@@ -25,6 +25,8 @@
 
 - **[[memory]]** : *Mémoire Opérationnelle & Préférences Apprises*
   Buffer d'apprentissage court/moyen terme de l'agent IA, sanctuarisé sous les 50 lignes (style sans tiret cadratin, habitudes techniques, REX projets).
+- **[[governance]]** : *Socle de Gouvernance Agentique (Data & Délégation)*
+  Constitution courte commune, politique de confidentialité (`standard` vs `sovereign`) avec héritage projets, matrice des domaines et registre anti-répétition (TTL 30 jours) scellés par [[ADR-016-Socle-Gouvernance-et-Skill-arca-briefing]].
 - **[[rules-email]]** : *Règles Métier & Préférences de Tri des Emails*
   Mémoire spécialisée du skill `arca-email-process` consignant les règles d'expéditeurs apprises selon les 3 lots GTD (bruit, références, actions).
 - **[[rules-tasks]]** : *Règles Métier & Cartographie GTD des Tâches*

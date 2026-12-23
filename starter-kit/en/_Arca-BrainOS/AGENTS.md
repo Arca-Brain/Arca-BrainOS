@@ -24,6 +24,7 @@ PATH_NOTES: "2-Ressources/Notes/"
 PATH_ARCHIVES: "4-Archives/Projets/"
 PATH_SYSTEM: "_Arca-BrainOS/"
 PATH_MEMORY: "_Arca-BrainOS/memory.md"
+PATH_GOVERNANCE: "_Arca-BrainOS/governance.md"
 PATH_ADR: "_Arca-BrainOS/adr/"
 ```
 
@@ -60,7 +61,9 @@ PATH_ADR: "_Arca-BrainOS/adr/"
 
 ### 🪵 4. Deep Work & Execution Cluster
 - `arca-resume` -> Load `/_Arca-BrainOS/skills/Skill_arca-resume.md`
+- `arca-briefing` (aliases: `briefing`, `brain-briefing`, `arca-briefing review`) -> Load `/_Arca-BrainOS/skills/Skill_arca-briefing.md`
 - `arca-close-session` -> Load `/_Arca-BrainOS/skills/Skill_arca-close-session.md`
 - `arca-archive-project` (aliases: `archive-project`) -> Load `/_Arca-BrainOS/skills/Skill_arca-archive-project.md`
 - `arca-grill` (aliases: `grill-me`, `brain-grill`) -> Load `/_Arca-BrainOS/skills/Skill_arca-grill.md`
+- `arca-solve` (aliases: `brain-solve`, `arca-5why`, `arca-problem`) -> Load `/_Arca-BrainOS/skills/Skill_arca-solve.md`
 - `arca-adr` (aliases: `create-adr`, `brain-adr`) -> Load `/_Arca-BrainOS/skills/Skill_arca-adr.md`

@@ -15,6 +15,7 @@ tags:
 
 ---
 ## Steps
+0. **Macro-Life Radar (Optional / Proactive)**: Run `arca-briefing` (manually or via scheduled orchestrator under ZDR) to surface seasonal Area rituals, key dates (J+21), incubating projects, and dormant active projects (> 60 days) into `0-Inbox/Brief-Arca-Semaine.md`, then process via `arca-briefing review` (*Inbox Zero*).
 1. **Start & Frame Session**: Run `arca-resume @[Project]` to load operational memory (`memory.md`), scan project status, receive intention proposal, and log start timestamp `[HH:mm]`.
 2. **Clarify Intention**: Align AI on exact focus.
 3. **Execute Work**: Co-create code, documents, or methods.
@@ -31,5 +32,5 @@ tags:
 - **Agentic Orchestration ([[Skill_arca-close-session]]):** Inventories done/remaining tasks, collects actual duration, computes net time saved vs manual benchmark, writes session summary, updates frontmatter metadata.
 
 ### 🔗 Associated Agentic Skills
-- [[Skill_arca-resume]], [[Skill_arca-close-session]].
+- [[Skill_arca-briefing]], [[Skill_arca-resume]], [[Skill_arca-close-session]].
 

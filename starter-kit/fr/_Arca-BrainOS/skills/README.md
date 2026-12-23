@@ -25,7 +25,9 @@
 
 ### 🪵 4. Cluster Deep Work & Session : [[Process-Pilotage-de-Projets-et-Deep-Work]] & [[Process-Capitalisation-et-Synthese-MOC]]
 - [[Skill_arca-resume]] : *Démarrage et cadrage cognitif avant un run de Deep Work avec initialisation du journal.*
+- [[Skill_arca-briefing]] : *Briefing proactif macro-vie (saisonnalité des Domaines, éphéméride J+21, réveil `_Incubation/` et projets dormants > 60j) avec gouvernance ZDR/standard et revue auto-nettoyante.*
 - [[Skill_arca-close-session]] : *Clôture de session, bilan temporel/ROI IA, mise à jour des tâches, journal de bord et sauvegarde Git adaptative.*
 - [[Skill_arca-archive-project]] : *Clôture finale, audit des tâches, capitalisation d'apprentissage et archivage physique vers 4-Archives/Projets/ ([[Process-Archivage-de-Projet]]).*
 - [[Skill_arca-grill]] : *Crible socratique par rounds (arbre de conception et frontière de décisions) pour challenger et verrouiller l'architecture avant implémentation.*
+- [[Skill_arca-solve]] : *Résolution de problèmes et causes racines par la méthode des 5 Pourquoi (Toyota / Qonto), sas de chiffrage anti-faux problèmes, scan émotionnel conditionnel et échelle de subsidiarité minimale.*
 - [[Skill_arca-adr]] : *Enregistrement et scellement d'une décision d'architecture dans `_Arca-BrainOS/adr/` selon le template standard.*

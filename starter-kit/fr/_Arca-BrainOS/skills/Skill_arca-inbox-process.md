@@ -12,7 +12,7 @@ Nettoyer, structurer et trier intelligemment les notes brutes et documents prés
 
 1. **Identification & Analyse Préliminaire :**
    - Si une note spécifique est fournie (ex: `[[Nom-de-note]]`), cible cette note dans `0-Inbox/`.
-   - Si aucun argument n'est fourni, scanne le dossier `0-Inbox/` pour l'ensemble des fichiers `.md` (exclure les sous-dossiers, les fichiers cachés et le fichier tampon `Emails-Actions-Todo.md` réservé à `arca-task-process`).
+   - Si aucun argument n'est fourni, scanne le dossier `0-Inbox/` pour l'ensemble des fichiers `.md` (exclure les sous-dossiers, les fichiers cachés, le fichier tampon `Emails-Actions-Todo.md` réservé à `arca-task-process`, ainsi que le sas proactif `Brief-Arca-Semaine.md` réservé à `arca-briefing`).
    - Pour chaque note, analyse son contenu brut et ses métadonnées YAML.
 
 2. **Gare de Triage & Qualification de Category :**

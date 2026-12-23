@@ -12,7 +12,7 @@ Clean, structure, and route raw notes and documents in `0-Inbox/`. Acts as an en
 
 1. **Identification & Preliminary Analysis:**
    - If a specific note is provided (e.g. `[[Note-Title]]`), target that note in `0-Inbox/`.
-   - If no argument is provided, scan all `.md` files in `0-Inbox/` (excluding subfolders, hidden files, and the staging buffer `Emails-Actions-Todo.md` reserved for `arca-task-process`).
+   - If no argument is provided, scan all `.md` files in `0-Inbox/` (excluding subfolders, hidden files, the staging buffer `Emails-Actions-Todo.md` reserved for `arca-task-process`, and the proactive airlock `Brief-Arca-Semaine.md` reserved for `arca-briefing`).
    - Analyze raw content and YAML frontmatter for each note.
 
 2. **Triage & Category Qualification:**

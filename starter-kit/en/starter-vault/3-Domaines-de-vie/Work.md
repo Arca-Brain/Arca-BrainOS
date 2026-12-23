@@ -1,6 +1,8 @@
 ---
 date_created: 2026-08-01
 type: area
+confidentiality: "standard"
+proactive: true
 tags:
   - area
   - work
