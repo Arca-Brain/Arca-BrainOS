@@ -15,7 +15,7 @@
 - **`[[_Arca-BrainOS/scripts/README|scripts/]]`** : *Scripts & Automated Registries*
   Houses shell utilities (YouTube ingestion) and duplicate prevention registries.
 - **`[[_Arca-BrainOS/adr/README|adr/]]`** : *Architecture Decision Records*
-  Official registry of foundational architectural decisions and structural trade-offs (ADR-001 to ADR-012).
+  Official registry of foundational architectural decisions and structural trade-offs (ADR-001 to ADR-016).
 - **`tests/`** : *Agentic Test Bench & Fixtures*
   Contains test fixtures (`fixtures/`) and the automated non-regression evaluation suite (`arca-test`).
 
@@ -25,6 +25,8 @@
 
 - **[[memory]]** : *Operational Memory & Learned Preferences*
   Short/medium-term learning buffer for the AI agent, strictly capped under 50 lines (style guidelines, technical habits, project REX).
+- **[[governance]]** : *Agentic Governance Foundation (Data & Delegation)*
+  Shared delegation constitution, confidentiality policy (`standard` vs. `sovereign`) with project inheritance, Area mini-mandates, and 30-day anti-repetition registry (sealed by [[ADR-016-Governance-Foundation-and-Skill-arca-briefing]]).
 - **[[rules-email]]** : *Business Rules & Email Triage Preferences*
   Specialized memory for `arca-email-process` storing learned sender rules across the 3 GTD batches (noise, reference, actions).
 - **[[rules-tasks]]** : *Business Rules & GTD Task Mapping*

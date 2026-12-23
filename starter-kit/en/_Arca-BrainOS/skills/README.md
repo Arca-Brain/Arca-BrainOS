@@ -25,7 +25,9 @@
 
 ### 🪵 4. Deep Work & Execution Cluster : [[Process-Project-Management-and-Deep-Work]] & [[Process-Cross-Project-Capitalization-and-MOC]]
 - [[Skill_arca-resume]] : *Start and cognitive framing before a Deep Work run with log initialization.*
+- [[Skill_arca-briefing]] : *Proactive macro-life radar (seasonal Area rituals, J+21 key dates, `_Incubation/` wake-ups, dormant projects > 60 days) with ZDR/standard governance and self-cleaning review.*
 - [[Skill_arca-close-session]] : *Session closure, AI ROI calculation, task updates, project session worklog, and adaptive Git backup.*
 - [[Skill_arca-archive-project]] : *Final closure, task resolution, learning capitalization, and physical archiving to 4-Archives/Projets/ ([[Process-Project-Archiving]]).*
 - [[Skill_arca-grill]] : *Socratic grilling by rounds (design tree and decision frontier) to challenge and solidify architecture before implementation.*
+- [[Skill_arca-solve]] : *Anti-complexity problem solving and 5 Whys root-cause analysis (Toyota / Qonto), friction quantification airlock, conditional emotional scan, and strict subsidiarity ladder.*
 - [[Skill_arca-adr]] : *Record and seal architectural decisions in `_Arca-BrainOS/adr/` following the standard template.*

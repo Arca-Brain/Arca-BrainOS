@@ -32,7 +32,7 @@ status: "#completed"
 [![LLM Agnostic](https://img.shields.io/badge/LLM-Agnostic%20%26%20Portable-emerald?style=flat-square)](#-key-design-principles)
 [![ROI Speed](https://img.shields.io/badge/ROI-Speed%20x4%20⚡-orange?style=flat-square)](#-proven-field-roi--speed-x4)
 
-**[Quickstart](#-quickstart-1-minute-onboarding)** · **[Getting Started](GETTING_STARTED.md)** · **[Manifesto](MANIFESTO.md)** · **[Architecture](#-architecture--vault-topography-decoupled-design)** · **[Contributing](CONTRIBUTING.md)**
+**[Quickstart](#-quickstart-1-minute-onboarding)** · **[Getting Started](GETTING_STARTED.md)** · **[Manifesto](MANIFESTO.md)** · **[Architecture & ZDR](ARCHITECTURE.md)** · **[Contributing](CONTRIBUTING.md)**
 
 ---
 
@@ -119,10 +119,12 @@ Arca-BrainOS uses a **strictly decoupled 2-part architecture**:
 Your-Obsidian-Vault/
 ├── _Arca-BrainOS/                # 🧠 PART A: Core Engine Container (100% Portable)
 │   ├── AGENTS.md                 # System configuration & path variables
+│   ├── governance.md             # Governance foundation (ZDR privacy & delegation)
+│   ├── memory.md                 # Frugal operational memory (< 50 lines)
 │   ├── log.md                    # Single-line audit log (1 line / action)
 │   ├── skills/                   # 🔌 Modular Agentic Skills (Skill_arca-*.md)
 │   ├── process/                  # 📚 Methodological Guides (Process-*.md)
-│   ├── templates/                # 📄 Note Templates (Project, Theme, Area, ADR)
+│   ├── templates/                # 📄 Note Templates (Project, Theme, Area, ADR, Governance)
 │   ├── adr/                      # 📜 Architecture Decision Records (ADR-001...)
 │   └── tests/                    # 🧪 Agentic Test Harness & Fixtures
 │
@@ -133,6 +135,8 @@ Your-Obsidian-Vault/
 ├── 3-Domaines-de-vie/            # Permanent Life Areas (README.md index)
 └── 4-Archives/                   # Completed Projects & Inactive Areas
 ```
+
+> 🏗️ **Infrastructure, ZDR Sovereignty & Proactivity:** To see how to scale your deployment in stages (from a local laptop to European ZDR routing, 24/7 mobility, and governed proactive AI agents), read **[ARCHITECTURE.md](ARCHITECTURE.md)**.
 
 ---
 

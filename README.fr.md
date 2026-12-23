@@ -32,7 +32,7 @@ status: "#completed"
 [![LLM Agnostique](https://img.shields.io/badge/LLM-Agnostique%20%26%20Portable-emerald?style=flat-square)](#-principes-cl%C3%A9s-de-conception)
 [![Vitesse ROI](https://img.shields.io/badge/ROI-Vitesse%20x4%20⚡-orange?style=flat-square)](#-roi-terrain-mesur%C3%A9--m%C3%A9triques)
 
-**[Quickstart](#-quickstart-onboarding-en-1-minute)** · **[Guide Onboarding](GETTING_STARTED.fr.md)** · **[Manifeste](MANIFESTO.fr.md)** · **[Architecture](#-architecture--topographie-du-vault-conception-d%C3%A9coupl%C3%A9e)** · **[Contribuer](CONTRIBUTING.fr.md)**
+**[Quickstart](#-quickstart-onboarding-en-1-minute)** · **[Guide Onboarding](GETTING_STARTED.fr.md)** · **[Manifeste](MANIFESTO.fr.md)** · **[Architecture & ZDR](ARCHITECTURE.fr.md)** · **[Contribuer](CONTRIBUTING.fr.md)**
 
 ---
 
@@ -119,10 +119,12 @@ Arca-BrainOS repose sur une **architecture strictement découplée en deux parti
 Votre-Coffre-Obsidian/
 ├── _Arca-BrainOS/                # 🧠 PARTIE A : Le Conteneur Moteur OS (100% Portable)
 │   ├── AGENTS.md                 # Configuration système & variables de sentiers
+│   ├── governance.md             # Socle de gouvernance (confidentialité ZDR & mandats)
+│   ├── memory.md                 # Mémoire opérationnelle frugale (< 50 lignes)
 │   ├── log.md                    # Journal d'audit chronologique (1 ligne / action)
 │   ├── skills/                   # 🔌 Compétences Agentiques Modulaires (Skill_arca-*.md)
 │   ├── process/                  # 📚 Fiches Méthodologiques (Process-*.md)
-│   ├── templates/                # 📄 Modèles de Notes (Projet, Theme, Area, ADR)
+│   ├── templates/                # 📄 Modèles de Notes (Projet, Theme, Area, ADR, Governance)
 │   ├── adr/                      # 📜 Registre des Décisions d'Architecture (ADR-001...)
 │   └── tests/                    # 🧪 Banc d'Essai Agentique & Fixtures
 │
@@ -133,6 +135,8 @@ Votre-Coffre-Obsidian/
 ├── 3-Domaines-de-vie/            # Domaines de responsabilité (Index README.md)
 └── 4-Archives/                   # Projets Clôturés & Domaines Inactifs
 ```
+
+> 🏗️ **Infrastructure, Souveraineté ZDR & Proactivité :** Pour voir comment faire évoluer votre déploiement par paliers (du laptop local au routage européen ZDR, à la mobilité 24/7 et aux agents IA proactifs gouvernés), consultez **[ARCHITECTURE.fr.md](ARCHITECTURE.fr.md)**.
 
 ---
 

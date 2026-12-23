@@ -17,6 +17,7 @@ tags:
 ---
 ## Input
 * Mémoire opérationnelle de l'utilisateur (`_Arca-BrainOS/memory.md`) pour charger les préférences de travail et le style.
+* Socle de gouvernance agentique (`_Arca-BrainOS/governance.md`) pour les règles de confidentialité (`standard` vs `sovereign`), les mandats des Domaines et le registre anti-répétition.
 * Note du projet cible `P-[Nom-Projet]` située dans `1-Projects/`.
 * Notes de travail associées (`Working Documents`) référencées dans le projet.
 * Journal de bord des sessions antérieures (`## 🪵 Journal de Bord des Sessions`).
@@ -71,6 +72,7 @@ tags:
   Le travail est capitalisé, les progrès sont mesurables et la mémoire du projet est préservée.
 
 ### 🔗 Compétences Agentiques Associées
+- [[Skill_arca-briefing]] : Radar proactif macro-vie (saisonnalité des Domaines, éphéméride J+21, réveil `_Incubation/` et projets dormants > 60j) avec gouvernance ZDR/standard et revue auto-nettoyante.
 - [[Skill_arca-resume]] : Cadrage cognitif et initiation horodatée du journal de session.
 - [[Skill_arca-close-session]] : Clôture de session, bilan d'avancement, calcul de productivité ROI et consolidation YAML.
 
@@ -83,8 +85,9 @@ tags:
 
 ## Intégration IA & Répartition Humain/Machine
 
-| Étape | Levier | Solution Technique (Skill / n8n) | Rôle Humain & Arbitrage | Statut |
+| Étape | Levier | Solution Technique (Skill / Orchestrateur) | Rôle Humain & Arbitrage | Statut |
 | :--- | :--- | :--- | :--- | :--- |
+| **0. Radar Macro-Vie (Optionnel / Proactif)** | **Agent IA (ZDR)** | Commande `arca-briefing` (Saisonnalité, éphéméride J+21, `_Incubation/`, projets > 60j ➔ `0-Inbox/Brief-Arca-Semaine.md`). | **Revue choisie** : Lancer `arca-briefing review` pour router les actions, ignorer 30j ou purger (*Inbox Zero*). | 🟢 (Opérationnel) |
 | **1. Cadrage & Ré-immersion** | **Agent IA** | Commande `arca-resume` (Scanne le projet, horodate l'ouverture HH:mm & initie la session dans le journal). | **Intention** : Confirmer ou ajuster le focus proposé par l'IA. | 🟢 (Opérationnel) |
 | **2. Exécution du travail** | **Agent + Humain** | Pair-programming, génération d'écrits assistée. | **Créativité & Jugement** : Décisions stratégiques et rédaction. | 🟢 (Opérationnel) |
 | **3. Clôture & Journalisation** | **Agent IA** | Commande `arca-close-session` (Horodate de fin, calcul durée/ROI sans IA, mise à jour tâches & YAML cumulé). | **Validation** : Vérifier l'exactitude du bilan rédigé. | 🟢 (Opérationnel) |

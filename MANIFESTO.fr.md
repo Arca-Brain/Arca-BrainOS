@@ -72,3 +72,7 @@ Arca-BrainOS sanctuarise la pensée au sein de fichiers ouverts sous licence lib
 * **Le Rôle du Calcul :** Les LLMs manipulent des symboles mathématiques avec brio : ils excellent dans la synthèse, la vitesse et la mise en forme.
 * **La Symbiose Organologique :** La vraie puissance naît de la rencontre entre l'intention humaine incarnée et la rapidité d'exécution de la machine, sans dissoudre l'humain dans des mirages transhumanistes.
 * **Pourquoi l'IA Exige un Harnais Intentionnel :** Laisser un agent apprendre seul en boucle fermée via des vecteurs opaques mène au désalignement cumulatif (*context rot*) et à la perte de contrôle. L'IA exige un **harnais cognitif intentionnel** : une armature transparente et déterministe où l'humain demeure le conservateur conscient du sens, et où chaque mémoire persistante reste ancrée dans des fichiers Markdown vérifiés par l'humain.
+
+---
+
+> 🏗️ **Du Manifeste à la Pratique :** Pour découvrir comment traduire concrètement cette souveraineté dans votre infrastructure (du laptop local au ZDR européen, à la mobilité 24/7 et aux agents IA proactifs gouvernés), consultez **[ARCHITECTURE.fr.md](ARCHITECTURE.fr.md)**.

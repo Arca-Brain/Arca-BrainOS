@@ -25,6 +25,7 @@ PATH_ARCHIVES: "4-Archives/Projets/"
 PATH_SYSTEM: "_Arca-BrainOS/"
 PATH_PLAYBOOKS: "_Arca-BrainOS/playbooks/"
 PATH_MEMORY: "_Arca-BrainOS/memory.md"
+PATH_GOVERNANCE: "_Arca-BrainOS/governance.md"
 PATH_ADR: "_Arca-BrainOS/adr/"
 ```
 
@@ -83,12 +84,16 @@ Lorsque l'utilisateur invoque l'une de ces commandes spécifiques (prefixée par
 ### 🪵 4. Cluster Deep Work & Session : [[Process-Pilotage-de-Projets-et-Deep-Work]] & [[Process-Capitalisation-et-Synthese-MOC]]
 - `arca-resume` ou `resume` / `brain-resume` -> Charge `/_Arca-BrainOS/skills/Skill_arca-resume.md`
   *Rôle :* Démarrage et cadrage cognitif. Scanne le projet cible pour récapituler l'état d'avancement, fixer les objectifs de la session de Deep Work, et lister les livrables attendus.
+- `arca-briefing` ou `briefing` / `brain-briefing` / `arca-briefing review` -> Charge `/_Arca-BrainOS/skills/Skill_arca-briefing.md`
+  *Rôle :* Briefing proactif macro-vie (saisonnalité des Domaines, éphéméride J+21, réveil `_Incubation/` et projets dormants > 60j) gouverné par `_Arca-BrainOS/governance.md` (`standard` vs `sovereign` ZDR), avec sas auto-nettoyant `0-Inbox/Brief-Arca-Semaine.md`.
 - `arca-close-session` ou `close-session` / `brain-close-session` -> Charge `/_Arca-BrainOS/skills/Skill_arca-close-session.md`
   *Rôle :* Clôture de session. Trie les tâches réalisées/restantes par sous-sections, rédige le journal de bord de session à la fin du projet (`P-`), synchronise les actions globales et scelle la sauvegarde Git adaptative.
 - `arca-archive-project` ou `archive-project` / `brain-archive-project` -> Charge `/_Arca-BrainOS/skills/Skill_arca-archive-project.md`
   *Rôle :* Clôture finale et archivage physique (`mv` vers `4-Archives/Projets/`). Audite les tâches résiduelles, extrait les apprentissages (orientés vers `memory.md` sans altérer `AGENTS.md`), scelle les métadonnées (`status: completed`), et actualise les Domaines de vie.
 - `arca-grill` ou `grill-me` / `brain-grill` -> Charge `/_Arca-BrainOS/skills/Skill_arca-grill.md`
   *Rôle :* Crible socratique par rounds (arbre de conception et frontière de décisions) pour challenger et verrouiller l'architecture des compétences (`skills/`) d'Arca-BrainOS avant implémentation.
+- `arca-solve` ou `brain-solve` / `arca-5why` / `arca-problem` -> Charge `/_Arca-BrainOS/skills/Skill_arca-solve.md`
+  *Rôle :* Sparring-partner socratique anti-complexité. Déconstruit les problèmes et irritants par la méthode des 5 Pourquoi (Toyota / Qonto), élimine les faux problèmes par le chiffrage de friction, neutralise les blocages émotionnels et impose l'échelle de subsidiarité minimale ("le crochet à 3 €").
 - `arca-adr` ou `create-adr` / `brain-adr` -> Charge `/_Arca-BrainOS/skills/Skill_arca-adr.md`
   *Rôle :* Enregistrement et scellement d'une décision d'architecture dans `_Arca-BrainOS/adr/` selon `Template-ADR.md`. Fige le contexte, la décision, les compromis et les alternatives écartées.
 

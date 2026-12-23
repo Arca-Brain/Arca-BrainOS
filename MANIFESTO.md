@@ -74,3 +74,7 @@ Arca-BrainOS makes the opposite choice: sanctuarizing thought within open local 
 * **The Role of Computation:** Large Language Models manipulate symbols mathematically: they excel at synthesis, pattern recognition, and speed.
 * **Organological Symbiosis:** True power emerges from the union of embodied human intent and machine execution speed, without dissolving human agency into transhumanist illusions.
 * **Why AI Needs an Intentional Harness:** Leaving an agent to learn on its own through uncurated vector loops (the myth of blind self-learning) inevitably produces cumulative drift (*context rot*) and loss of control. AI requires an **Intentional Cognitive Harness**: a transparent, deterministic framework where the human remains the conscious curator of meaning, and where every persistent memory is grounded in human-verified Markdown files.
+
+---
+
+> 🏗️ **From Manifesto to Infrastructure:** To see how to translate this sovereignty into your real-world setup (from a local laptop to European ZDR routing, 24/7 mobility, and governed proactive AI agents), read **[ARCHITECTURE.md](ARCHITECTURE.md)**.

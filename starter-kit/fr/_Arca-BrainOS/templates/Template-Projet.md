@@ -10,6 +10,8 @@ areas:
   - "[[Creativite]]"
 themes:
   - "[[T-Nom-Theme]]"
+# confidentiality: "" # Optionnel (hérite par défaut du Domaine parent le plus strict : standard | sovereign)
+# proactive: true     # Optionnel (hérite par défaut du Domaine parent : true | false)
 last_session: ""
 sessions_count: 0
 total_real_duration: "0h00"

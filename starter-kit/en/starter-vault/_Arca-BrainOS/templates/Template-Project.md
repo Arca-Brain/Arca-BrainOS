@@ -10,6 +10,8 @@ areas:
   - "[[Creativity]]"
 themes:
   - "[[T-Theme-Name]]"
+# confidentiality: "" # Optional (inherits strictest parent Area by default: standard | sovereign)
+# proactive: true     # Optional (inherits parent Area by default: true | false)
 last_session: ""
 sessions_count: 0
 total_real_duration: "0h00"
