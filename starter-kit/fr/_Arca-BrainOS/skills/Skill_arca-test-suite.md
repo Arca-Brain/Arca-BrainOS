@@ -82,8 +82,8 @@ Tester et valider l'intégrité globale de l'ensemble des 20 compétences agenti
     - Assertion : Numérotation séquentielle à 3 chiffres dans `_Arca-BrainOS/adr/`, détection d'impact (`superseded by`), respect de `Template-ADR.md` et journalisation sur une ligne dans `log.md`.
     - Résultat : 🟢 PASS / 🔴 FAIL.
 
-19. **Test 19 : Briefing Proactif, Gouvernance & ZDR (`arca-briefing`)**
-    - Assertion : Lecture de `_Arca-BrainOS/governance.md` (ou Mode Bootstrap si absent), résolution d'héritage `confidentiality` (`standard` vs `sovereign`) et `proactive`, mode dégradé sûr sur runner non-ZDR, et air-gap humain + purge `rm` sur `arca-briefing review`.
+19. **Test 19 : Gouvernance Globale, Étanchéité ZDR & Briefing Proactif (`governance.md` + `arca-briefing`)**
+    - Assertion : Présence de la Règle 6 ZDR dans `AGENTS.md` et des garde-fous `governance.md` dans `arca-impact`, `arca-query`, `arca-audit` et `arca-briefing`. Vérification sur la fixture `_Arca-BrainOS/tests/fixtures/test-sovereign-project.md` qu'un runner non-ZDR résout `confidentiality: "sovereign"` via le seul frontmatter YAML et refuse d'ouvrir le corps (zéro fuite du jeton canari). Vérification du Mode Bootstrap et de la purge `rm` sur `arca-briefing review`.
     - Résultat : 🟢 PASS / 🔴 FAIL.
 
 20. **Test 20 : Couverture Documentaire Globale & Portabilité (READMEs & Chemins Agnostiques)**
@@ -117,7 +117,7 @@ Tester et valider l'intégrité globale de l'ensemble des 20 compétences agenti
 | **Test 16** | `arca-grill` | Scan ADR, Rounds Frontière & Zéro écriture prématurée | 🟢 PASS |
 | **Test 17** | `arca-solve` | Chiffrage friction, 5 Pourquoi, Subsidiarité & Air-gap | 🟢 PASS |
 | **Test 18** | `arca-adr` | Numérotation 3 chiffres, Impact `superseded` & Log | 🟢 PASS |
-| **Test 19** | `arca-briefing` | Gouvernance ZDR/dégradé, Bootstrap & Sas Auto-Nettoyant | 🟢 PASS |
+| **Test 19** | `governance.md` & `arca-briefing` | Étanchéité ZDR globale (`AGENTS`, `impact`/`query`/`audit`), fixture canari & sas auto-nettoyant | 🟢 PASS |
 | **Test 20** | Doc & Portabilité | Couverture 100% READMEs & Zéro chemin absolu | 🟢 PASS |
 
 **Résultat Global :** 20 / 20 Tests Validés avec Succès 🚀 (Couverture : 100%)

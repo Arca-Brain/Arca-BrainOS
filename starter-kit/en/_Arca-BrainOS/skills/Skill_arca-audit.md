@@ -29,6 +29,7 @@ Scan the vault structure to detect friction, orphan notes, maintain graph integr
    - Verify every file is referenced as a wikilink in `skills/README.md` and `process/README.md` as well as `AGENTS.md`.
 
 5. **Project Time & ROI Consolidation (Active & Archived):**
+   - **ZDR Privacy Filter (`_Arca-BrainOS/governance.md`):** On any non-ZDR runner, consult `_Arca-BrainOS/governance.md` first. Exclude `sovereign` notes/projects from content scans (broken links, body audits); for the ROI rollup below, read strictly the YAML frontmatter timing keys without inspecting the note body.
    - Scan all project files in `1-Projects/` and `4-Archives/Projets/`.
    - Extract YAML metadata: `sessions_count`, `total_real_duration`, `total_estimated_manual`, `total_time_saved`.
    - Calculate total sessions, real Deep Work hours, manual estimate, net time saved, and overall speed multiplier.

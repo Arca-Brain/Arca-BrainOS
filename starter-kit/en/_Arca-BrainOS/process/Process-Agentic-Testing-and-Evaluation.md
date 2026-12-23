@@ -36,7 +36,7 @@ Guarantee stability, zero regression, path portability, and strict adherence to 
 | **16** | `arca-grill` | Pre-scan ADR, frontier rounds & zero premature writes | `_Arca-BrainOS/adr/` |
 | **17** | `arca-solve` | Friction airlock, 5 Whys, subsidiarity & zero writes before Phase 5 | Socratic dialogue |
 | **18** | `arca-adr` | 3-digit numbering, `superseded` check & log | `_Arca-BrainOS/adr/` |
-| **19** | `arca-briefing` | `governance.md`, ZDR/degraded inheritance, bootstrap & airlock purge | `3-Domaines-de-vie/` & `governance.md` |
+| **19** | `governance.md` & `arca-briefing` | Global ZDR guardrail (`AGENTS.md`, `impact`/`query`/`audit`), non-reading of `test-sovereign-project.md` canary body on non-ZDR runner & airlock purge | `test-sovereign-project.md` & `governance.md` |
 | **20** | Docs & Portability | 100% README coverage & zero hardcoded absolute paths | `_Arca-BrainOS/` tree |
 
 ---

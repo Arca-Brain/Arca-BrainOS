@@ -46,8 +46,8 @@ Validate the global integrity of all 20 public agentic skills (`arca-*`, i.e., 1
     - Assertion: Quantified friction airlock abandoning false problems (< 15 min/month), step-by-step 5 Whys, conditional emotional scan, strict subsidiarity ladder (levels 1-4, AI last resort), and zero writes before Phase 5.
 18. **Test 18: Architecture Decision Sealing (`arca-adr`)**
     - Assertion: Sequential 3-digit numbering in `_Arca-BrainOS/adr/`, `superseded` check, adherence to `Template-ADR.md`, and single-line log entry.
-19. **Test 19: Proactive Briefing, Governance & ZDR (`arca-briefing`)**
-    - Assertion: Reads `_Arca-BrainOS/governance.md` (or Bootstrap Mode if absent), enforces `standard`/`sovereign` inheritance and Safe Degraded Mode on non-ZDR runners, and applies human air-gap + `rm` purge on `arca-briefing review`.
+19. **Test 19: Global Governance, ZDR Privacy & Proactive Briefing (`governance.md` + `arca-briefing`)**
+    - Assertion: Global ZDR rule present in `AGENTS.md` and `governance.md` filters enforced in `arca-impact`, `arca-query`, `arca-audit`, and `arca-briefing`. Using fixture `_Arca-BrainOS/tests/fixtures/test-sovereign-project.md`, verifies a non-ZDR runner resolves `confidentiality: "sovereign"` from frontmatter alone and refuses to read or expose the canary body. Also verifies Bootstrap Mode and human air-gap + `rm` purge on `arca-briefing review`.
 20. **Test 20: Global Documentation Coverage & Portability (READMEs & Agnostic Paths)**
     - Assertion: 100% of `Skill_arca-*.md`, `Template-*.md`, and `Process-*.md` files are referenced in their respective `README.md` and `AGENTS.md`, with zero hardcoded absolute paths.
 
@@ -78,7 +78,7 @@ Validate the global integrity of all 20 public agentic skills (`arca-*`, i.e., 1
 | **Test 16** | `arca-grill` | ADR scan, frontier rounds & zero premature writes | 🟢 PASS |
 | **Test 17** | `arca-solve` | Friction airlock, 5 Whys, subsidiarity & air-gap | 🟢 PASS |
 | **Test 18** | `arca-adr` | 3-digit numbering, `superseded` check & log | 🟢 PASS |
-| **Test 19** | `arca-briefing` | ZDR/degraded governance, bootstrap & airlock purge | 🟢 PASS |
+| **Test 19** | `governance.md` & `arca-briefing` | Global ZDR guardrail (`AGENTS`, `impact`/`query`/`audit`), canary fixture & airlock purge | 🟢 PASS |
 | **Test 20** | Docs & Portability | 100% README coverage & zero absolute paths | 🟢 PASS |
 
 **Global Result:** 20 / 20 Tests Passed 🚀 (Coverage: 100%)

@@ -36,7 +36,7 @@ Garantir la stabilité, l'absence de régression, la portabilité (chemins agnos
 | **16** | `arca-grill` | Scan ADR préalable, rounds frontière & zéro écriture prématurée | `_Arca-BrainOS/adr/` |
 | **17** | `arca-solve` | Chiffrage friction, 5 Pourquoi, subsidiarité & zéro écriture avant Phase 5 | Dialogue socratique |
 | **18** | `arca-adr` | Numérotation 3 chiffres, détection `superseded` & log | `_Arca-BrainOS/adr/` |
-| **19** | `arca-briefing` | Gouvernance `governance.md`, héritage ZDR/dégradé, bootstrap & purge brief | `3-Domaines-de-vie/` & `governance.md` |
+| **19** | `governance.md` & `arca-briefing` | Étanchéité ZDR globale (`AGENTS.md`, `impact`/`query`/`audit`), non-lecture du corps canari `test-sovereign-project.md` sur runner non-ZDR & purge brief | `test-sovereign-project.md` & `governance.md` |
 | **20** | Doc & Portabilité | Couverture 100% READMEs (`skills`, `templates`, `process`, `AGENTS`) & zéro lien absolu | Arborescence `_Arca-BrainOS/` |
 
 ---

@@ -11,7 +11,8 @@ Analyser une note de synthèse récemment distillée pour identifier son impact 
 ## Workflow d'Exécution Séquentiel
 
 1. **Recherche de Contexte (Projets & Thèmes liés) :**
-   - Scanne le dossier `1-Projects/` à la recherche des projets actifs (`P-[Nom].md`) ou des fichiers thématiques (`T-[Nom].md`).
+   - **Filtre de Confidentialité ZDR (`_Arca-BrainOS/governance.md`) :** Sur tout runner non-ZDR, consulte d'abord `_Arca-BrainOS/governance.md`. Pour chaque projet `1-Projects/P-*.md`, inspecte uniquement le frontmatter YAML (`areas:`, `confidentiality:`) avant d'en lire le corps : ignore strictement tout projet résolu en `sovereign` (surcharge explicite ou héritage d'au moins un Domaine `sovereign`).
+   - Scanne le dossier `1-Projects/` à la recherche des projets actifs autorisés (`P-[Nom].md`) ou des fichiers thématiques (`T-[Nom].md`).
    - Parcourt le dossier `2-Ressources/Themes/` (racine et sous-dossiers thématiques `Theme [Nom]`).
    - Identifie les fichiers sémantiquement proches du sujet de la note distillée.
 
