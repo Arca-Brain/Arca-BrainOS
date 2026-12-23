@@ -19,7 +19,7 @@ status: "#completed"
 
 🇫🇷 **[Lire la version française (ARCHITECTURE.fr.md)](ARCHITECTURE.fr.md)**
 
-> 💬 *TLDR: Your Markdown vault never changes. Only the execution infrastructure around it grows in stages alongside your usage: reactive on a laptop, sovereign with ZDR, ubiquitous on a 24/7 server, then proactive under strict governance.*
+> 💬 *TLDR: Your Markdown vault never changes. Only the execution infrastructure around it grows in stages alongside your usage: reactive on a laptop, sovereign with ZDR, mobile on a 24/7 server, then proactive AI agents under strict governance.*
 
 > 🧭 **Context Note:** The progression below reflects my personal path and infrastructure choices around Arca-BrainOS. I have not yet written a dedicated tutorial covering the full server and Docker plumbing, but if you want to discuss this setup or would find a dedicated guide useful, feel free to reach out (via repository *Discussions* or *Issues*).
 
@@ -35,10 +35,10 @@ Arca-BrainOS strictly decouples **what endures** (your Markdown vault + the `_Ar
 
 | Stage | Usage & Mode | Infrastructure | What Unlocks |
 | :--- | :--- | :--- | :--- |
-| **1. Local Laptop** | Deep Work, distillation, GTD (*100% Pull*) | PC/Mac + Obsidian + CLI/Desktop *(Antigravity, Claude Code, OpenCode, Cursor)* | 80% of the value in 5 minutes, zero server, local Git. |
+| **1. Local Laptop** | Deep Work, capture, and distillation (*100% Pull*) | PC/Mac + Obsidian + CLI/Desktop *(Antigravity, Claude Code, OpenCode, Cursor)* | 80% of the value in 5 minutes, zero server, local Git. |
 | **2. Sovereign & ZDR** | Handle health, finance, and private reflection safely (*right from your laptop*) | Same laptop + dual routing `standard` / `sovereign` *(Scaleway Paris ZDR, Mistral, OVHcloud, or local Ollama)* | European sovereignty (outside US Cloud Act) and ZDR without blowing up your budget. |
 | **3. Mobile & 24/7** | Smartphone capture on the go, permanent access with laptop off | Lightweight server or NAS Docker + orchestrator *(OpenBot, Hermes, OpenClaw)* + **Syncthing** + Git | Zero-friction mobile ubiquity, role-based agents, and 3-2-1 backup. |
-| **4. Governed Proactivity** | Context prep, seasonal rituals, filtered monitoring (*Controlled Push*) | Scheduled AI agents + `_Arca-BrainOS/governance.md` + single anti-noise airlock | Agents that prepare the ground without ever spamming or creating stray tasks. |
+| **4. Governed Proactivity** | Context prep, Life Area seasonality, filtered monitoring (*Controlled Push*) | Scheduled AI agents + `_Arca-BrainOS/governance.md` + single anti-noise airlock | Agents that prepare the ground without ever spamming or creating stray tasks. |
 
 ---
 
@@ -47,13 +47,13 @@ Arca-BrainOS strictly decouples **what endures** (your Markdown vault + the `_Ar
 To make these four stages tangible, here is how my own setup evolved through real daily use:
 
 1. **Stage 1 (Starting on a Laptop):** I started 100% locally on my laptop (Obsidian + WSL + Antigravity CLI) on a standard subscription. That was more than enough for months to stabilize my skills, distill readings, and measure a clear speed gain across projects.
-2. **Stage 2 (Adding Local ZDR Sovereignty):** As soon as I wanted AI help on sensitive personal topics (health, personal finance, deep personal reflection), I added **OpenCode connected to Scaleway Generative APIs Paris** (open-weight models under strict ZDR, outside the US Cloud Act) right on the same laptop. I keep my standard flat-rate runner for everyday non-sensitive volume, and switch to Scaleway ZDR whenever the topic calls for it.
-3. **Stage 3 (24/7 Mobility on a Home NAS):** To capture raw ideas or YouTube videos from my phone without keeping my laptop awake, I deployed an agent orchestrator (**OpenBot**) in Docker on a **home NAS**, synced to my vault via **Syncthing** (encrypted peer-to-peer sync, zero third-party cloud) plus a bare Git repository. It runs role-specialized agents (a generalist, a mobile capture agent, and a distiller).
+2. **Stage 2 (Adding Local ZDR Sovereignty):** As soon as I wanted AI help on sensitive personal topics (health, personal finance, deep personal reflection), I added **OpenCode connected to Scaleway Generative APIs Paris** (open-weight models under strict ZDR, outside the US Cloud Act) directly on the same laptop (via OpenCode). I keep my standard flat-rate runner for everyday non-sensitive volume, and switch to Scaleway ZDR whenever the topic calls for it.
+3. **Stage 3 (24/7 Mobility on a Home NAS):** To use my 2ndBrain on the go, for example capturing raw ideas or YouTube videos from my phone without keeping my laptop awake, I deployed an agent orchestrator (**OpenBot**) in Docker on a **home NAS**, synced to my vault via **Syncthing** (encrypted peer-to-peer sync, zero third-party cloud) plus a bare Git repository. It runs role-specialized agents (a generalist, a mobile capture agent, and a distiller).
 4. **Stage 4 (Proactive & Governed AI Agents):** Finally, I added a dedicated agent pinned to **Scaleway Paris ZDR** running **scheduled AI routines** (e.g., a weekly Sunday evening pass) to surface seasonal rituals and prepare a short review in a single airlock file, with zero intrusive notifications.
 
 ---
 
-## 3. The Unified Governance Model (v1.1)
+## 3. The Unified Governance Model (version v1.1)
 
 As soon as AI agents run across multiple engines or operate proactively, two questions become essential: **what data is a model allowed to read?** and **what initiatives is an agent allowed to take?**
 
