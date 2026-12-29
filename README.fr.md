@@ -32,7 +32,7 @@ status: "#completed"
 [![LLM Agnostique](https://img.shields.io/badge/LLM-Agnostique%20%26%20Portable-emerald?style=flat-square)](#-principes-cl%C3%A9s-de-conception)
 [![Vitesse ROI](https://img.shields.io/badge/ROI-Vitesse%20x4%20⚡-orange?style=flat-square)](#-roi-terrain-mesur%C3%A9--m%C3%A9triques)
 
-**[Quickstart](#-quickstart-onboarding-en-1-minute)** · **[Guide Onboarding](GETTING_STARTED.fr.md)** · **[Manifeste](MANIFESTO.fr.md)** · **[Architecture & ZDR](ARCHITECTURE.fr.md)** · **[Contribuer](CONTRIBUTING.fr.md)**
+**[Quickstart](#-quickstart-onboarding-en-1-minute)** · **[Guide Onboarding](GETTING_STARTED.fr.md)** · **[Manifeste](MANIFESTO.fr.md)** · **[Architecture & ZDR](ARCHITECTURE.fr.md)** · **[Blog (Arca Letters)](https://arcaletters.substack.com/)** · **[Contribuer](CONTRIBUTING.fr.md)**
 
 ---
 
@@ -62,7 +62,7 @@ Le système articule harmonieusement deux dimensions de vos projets :
 
 Chaque projet est dynamiquement relié à vos **Domaines de vie (`3-Domaines-de-vie/`)** pour équilibrer votre énergie et nourrir vos rétrospectives saisonnières.
 
-> 📜 **Philosophie & Vision :** Pour comprendre la mutation anthropologique, le *Pharmakon* de Stiegler et le refus des monopoles d'IA fermés, consultez **[Le Manifeste du Workflow Augmenté (MANIFESTO.fr.md)](MANIFESTO.fr.md)**.
+> 📜 **Philosophie & Vision :** Pour comprendre la mutation anthropologique, le *Pharmakon* de Stiegler et le refus des monopoles d'IA fermés, consultez **[Le Manifeste du Workflow Augmenté (MANIFESTO.fr.md)](MANIFESTO.fr.md)** et suivez le prolongement sur **[Arca Letters (Substack)](https://arcaletters.substack.com/)**.
 
 <p align="center">
   <img src="assets/starter-vault-show-dont-tell.png" alt="Arca-BrainOS en action : Démonstration concrète de l'orchestration CLI et note Obsidian maillée" width="100%">

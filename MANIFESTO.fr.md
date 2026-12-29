@@ -76,3 +76,5 @@ Arca-BrainOS sanctuarise la pensée au sein de fichiers ouverts sous licence lib
 ---
 
 > 🏗️ **Du Manifeste à la Pratique :** Pour découvrir comment traduire concrètement cette souveraineté dans votre infrastructure (du laptop local au ZDR européen, à la mobilité 24/7 et aux agents IA proactifs gouvernés), consultez **[ARCHITECTURE.fr.md](ARCHITECTURE.fr.md)**.
+
+> ✍️ **Prolonger la réflexion (Le livre-feuilleton) :** Ce manifeste se prolonge dans **[Arca Letters : Habiter le basculement](https://arcaletters.substack.com/)**, une série d'essais sur Substack mêlant anthropologie de la technique et retours d'atelier sur un harnais cognitif souverain.
