@@ -21,7 +21,7 @@ status: "#completed"
 
 > 💬 *TLDR: Your Markdown vault never changes. Only the execution infrastructure around it grows in stages alongside your usage: reactive on a laptop, sovereign with ZDR, mobile on a 24/7 server, then proactive AI agents under strict governance.*
 
-> 🧭 **Context Note:** The progression below reflects my personal path and infrastructure choices around Arca-BrainOS. I have not yet written a dedicated tutorial covering the full server and Docker plumbing, but if you want to discuss this setup or would find a dedicated guide useful, feel free to reach out (via repository *Discussions* or *Issues*).
+> 🧭 **Context Note:** The progression below reflects my personal path and infrastructure choices around Arca-BrainOS. I have not yet written a dedicated tutorial covering the full server and Docker plumbing, but if you want to discuss this setup or would find a dedicated guide useful, feel free to reach out (via repository *Discussions* or *Issues*). Detailed workshop notes on these four stages will also be published progressively on **[Arca Letters](https://arcaletters.substack.com/)**.
 
 ---
 

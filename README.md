@@ -32,7 +32,7 @@ status: "#completed"
 [![LLM Agnostic](https://img.shields.io/badge/LLM-Agnostic%20%26%20Portable-emerald?style=flat-square)](#-key-design-principles)
 [![ROI Speed](https://img.shields.io/badge/ROI-Speed%20x4%20⚡-orange?style=flat-square)](#-proven-field-roi--speed-x4)
 
-**[Quickstart](#-quickstart-1-minute-onboarding)** · **[Getting Started](GETTING_STARTED.md)** · **[Manifesto](MANIFESTO.md)** · **[Architecture & ZDR](ARCHITECTURE.md)** · **[Contributing](CONTRIBUTING.md)**
+**[Quickstart](#-quickstart-1-minute-onboarding)** · **[Getting Started](GETTING_STARTED.md)** · **[Manifesto](MANIFESTO.md)** · **[Architecture & ZDR](ARCHITECTURE.md)** · **[Blog (Arca Letters)](https://arcaletters.substack.com/)** · **[Contributing](CONTRIBUTING.md)**
 
 ---
 
@@ -62,7 +62,7 @@ The system articulates two complementary dimensions of your projects:
 
 Each project dynamically links to your **Life Areas (`3-Domaines-de-vie/`)** to balance your energy and power your seasonal reviews.
 
-> 📜 **Philosophy & Vision:** To understand the anthropological mutation, Stiegler's *Pharmakon*, and the refusal of closed AI monopolies, read **[The Sovereign AI Workflow Manifesto (MANIFESTO.md)](MANIFESTO.md)**.
+> 📜 **Philosophy & Vision:** To understand the anthropological mutation, Stiegler's *Pharmakon*, and the refusal of closed AI monopolies, read **[The Sovereign AI Workflow Manifesto (MANIFESTO.md)](MANIFESTO.md)** and follow the continuation on **[Arca Letters (Substack)](https://arcaletters.substack.com/)**.
 
 <p align="center">
   <img src="assets/starter-vault-show-dont-tell.png" alt="Arca-BrainOS in action: CLI terminal orchestration on the left, structured Obsidian note wired to thematic cards on the right" width="100%">

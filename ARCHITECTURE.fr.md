@@ -21,7 +21,7 @@ status: "#completed"
 
 > 💬 *TLDR : Votre coffre Markdown ne change jamais. Seule l'infrastructure qui l'exécute évolue par paliers avec votre usage : réactif sur laptop, souverain en ZDR, mobile et sur serveur 24/7, puis agent AI proactif sous gouvernance stricte.*
 
-> 🧭 **Note de contexte :** La trajectoire ci-dessous reflète mon propre parcours et mes choix d'infrastructure personnels autour d'Arca-BrainOS. Je n'ai pas encore rédigé d'article ou de tutoriel détaillé sur toute cette partie serveur/Docker, mais si vous souhaitez échanger sur cette architecture ou si un guide dédié vous intéresse, n'hésitez pas à me contacter (via les *Discussions* ou *Issues* du dépôt).
+> 🧭 **Note de contexte :** La trajectoire ci-dessous reflète mon propre parcours et mes choix d'infrastructure personnels autour d'Arca-BrainOS. Je n'ai pas encore rédigé d'article ou de tutoriel détaillé sur toute cette partie serveur/Docker, mais si vous souhaitez échanger sur cette architecture ou si un guide dédié vous intéresse, n'hésitez pas à me contacter (via les *Discussions* ou *Issues* du dépôt). Des retours d'atelier détaillés sur ces quatre paliers seront également publiés au fil de l'eau sur **[Arca Letters](https://arcaletters.substack.com/)**.
 
 ---
 

@@ -78,3 +78,5 @@ Arca-BrainOS makes the opposite choice: sanctuarizing thought within open local 
 ---
 
 > 🏗️ **From Manifesto to Infrastructure:** To see how to translate this sovereignty into your real-world setup (from a local laptop to European ZDR routing, 24/7 mobility, and governed proactive AI agents), read **[ARCHITECTURE.md](ARCHITECTURE.md)**.
+
+> ✍️ **Going Further (The Living Essay Series):** This manifesto is the starting point of **[Arca Letters: Inhabiting the Shift](https://arcaletters.substack.com/)**, a Substack essay series written as a serialized book exploring the anthropological shift of AI, sovereign cognitive harnesses, and real-world workshop notes.
